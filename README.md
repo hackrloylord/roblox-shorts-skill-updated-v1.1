@@ -124,7 +124,7 @@ Use any free AI agent you like. Download one of these, upload the ZIP directly i
 
 | Agent | Direct Windows download | All platforms / notes |
 |---|---|---|
-| OpenCode | [opencode-desktop-windows-x64.exe](https://github.com/anomalyco/opencode/releases/latest/download/opencode-desktop-windows-x64.exe) | [All downloads - desktop, terminal, mobile](https://opencode.ai/download) |
+| OpenCode | [OpenCode - free AI coding agent](https://opencode.ai/product) | [OpenCode - desktop, terminal, mobile](https://opencode.ai/product) |
 | Antigravity | [Download Antigravity](https://antigravity.google/download) | [Download page - IDE, CLI, extension](https://antigravity.google/download) |
 | Kilo AI (Kilo Code) | [VS Code Marketplace - Kilo Code](https://marketplace.visualstudio.com/items?itemName=kilocode.kilo-code) | [Install guide / releases](https://kilo.ai/install) |
 | Free Buff | [Windows 64-bit installer](https://freebuff.com/) | [freebuff.com - 100% free coding agent](https://freebuff.com/) |
